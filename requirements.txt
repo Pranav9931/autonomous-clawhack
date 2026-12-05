@@ -1,0 +1,5 @@
+# Python 3.10 or newer (this machine: ~/.local/bin/python3.11)
+eth-account>=0.13
+lampos-kit @ https://github.com/autonomous-ai/lampOS/releases/download/lampos-kit-0.1.51/lampos_kit-0.1.51-py3-none-any.whl
+# Only needed with WALLET_BACKEND=cdp (the wallet's key held by Coinbase, not in .env)
+cdp-sdk>=1.53

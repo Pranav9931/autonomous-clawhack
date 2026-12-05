@@ -1,0 +1,27 @@
+categories[2]{count,highlighted,value}:
+  2,food,food
+  2,food-delivery,food-delivery
+products[2]:
+  - _id: dingdong-maicai-china
+    categories[2]: food,food-delivery
+    countries[1]: CN
+    currency: CNY
+    in_stock: true
+    keywords: []
+    name: DingDong Maicai China
+    slug: dingdong-maicai-china
+    type: giftcards
+    product_url: "https://www.bitrefill.com/dingdong-maicai-china/"
+  - _id: heytea-china
+    categories[2]: food,food-delivery
+    countries[1]: CN
+    currency: CNY
+    in_stock: true
+    keywords: []
+    name: Heytea China
+    slug: heytea-china
+    type: giftcards
+    product_url: "https://www.bitrefill.com/heytea-china/"
+found: 2
+page: 1
+per_page: 25

@@ -1,0 +1,22 @@
+id: luckin-coffee-china
+name: Luckin Coffee China
+country_code: CN
+currency: CNY
+categories[1]: food
+recipient_type: none
+in_stock: true
+reviews: []
+packages[5]{package_value,package_currency,payment_price,payment_currency}:
+  "15",CNY,"2.26",USD
+  "16",CNY,"2.40",USD
+  "18",CNY,"2.70",USD
+  "19",CNY,"2.85",USD
+  "20",CNY,"3.00",USD
+url: "https://www.bitrefill.com/luckin-coffee-china/"
+subtitles: Redeem for popular beverages via the app.
+descriptions: "<p>Luckin Coffee, China's largest coffee chain, offers an extensive selection of high-quality coffee products. With its rapid growth and innovative technology, it aims to become an essential part of everyday life for coffee enthusiasts globally.</p>\n<ul>\n  <li><strong>Order Drinks:</strong> Use the gift card to purchase a variety of coffees, from lattes to espressos.</li>\n  <li><strong>Unique Flavors:</strong> Explore exclusive blends and limited edition coffee options.</li>\n  <li><strong>Local Delicacies:</strong> Indulge in local snacks and treats available only in select locations.</li>\n  <li><strong>Experience Technology:</strong> Access seamless ordering and payment through the Luckin Coffee app.</li>\n</ul>"
+instructions: "<ol><li><span>This e-gift card can only be used in Luckin Coffee app platform. </span></li><li><span>To redeem this e-gift card, enter the voucher code under \"\"My\"\" - \"\"Redeem Coupons\"\" within the Luckin Coffee app platform.</span></li></ol>"
+payment_methods:
+  address_based[24]: ethereum,eth_base,usdc_base,usdt_erc20,usdt_trc20,usdc_erc20,usdc_polygon,usdt_polygon,usdc_arbitrum,usdt_arbitrum,usdc_solana,usdt_solana,solana,eth_arbitrum,usdc_bsc,usdt_bsc,lightning,ark,bitcoin,dogecoin,dash,litecoin,ton,usdt_ton
+  link_only[6]: fiat_card,google_pay,apple_pay,ideal,eps,p24
+  balance[2]: balance,cashback

@@ -1,0 +1,14 @@
+version = "1.0.0"
+tool = "order_coffee"                 # the voice's model calls this function when asked for a coffee
+needs = ["voice", "light"]
+asks = ["order me a coffee", "buy me a coffee", "get me a coffee"]   # said plainly, these start it too
+
+[permissions]
+speak = true
+light = true
+
+[[do]]                                # purple while the laptop prices the order
+light = { colour = "purple", level = 3, for = "20s", pattern = { kind = "breathe", period = "4s" } }
+
+[[do]]                                # a note the voice speaks from; the price and result come from the laptop
+say = "Say in a few words that you're on it and checking the price. Nothing more: no price, no question."
